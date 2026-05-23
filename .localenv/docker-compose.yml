@@ -1,0 +1,11 @@
+version: "3.8"
+services:
+  aws-emulator:
+    image: floci/floci:latest
+    container_name: saas_floci
+    ports:
+      - "4566:4566"
+    environment:
+      - DOCKER_HOST=unix:///var/run/docker.sock
+    volumes:
+      - /var/run/docker.sock:/var/run/docker.sock
