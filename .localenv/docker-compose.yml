@@ -1,8 +1,8 @@
 version: "3.8"
 services:
-  aws-emulator:
+  floci:
     image: floci/floci:latest
-    container_name: saas_floci
+    container_name: local_aws_cloud
     ports:
       - "4566:4566"
     environment:
